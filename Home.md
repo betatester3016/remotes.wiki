@@ -1,8 +1,8 @@
 ## IR Remote control key configuration guide
 
-1. INTRODUCTION
+1. HOME
 
-   1. Foreword
+   1. Index
 
 2. SOFTWARE OPERATION
 
