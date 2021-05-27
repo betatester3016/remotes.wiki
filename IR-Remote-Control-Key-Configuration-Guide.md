@@ -1,4 +1,4 @@
-## IR Remote Control Key Configuration Guide
+3.2. Appendix 2 Scan Code Table of Commonly Used Keys
 
 | SCANCODE | BUTTON | SCANCODE | BUTTON | SCANCODE | BUTTON |
 |:---:|:---:|:---:|:---:|:---:|:---:|
