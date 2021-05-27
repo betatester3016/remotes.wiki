@@ -4,6 +4,7 @@
 
 | SCANCODE | BUTTON | SCANCODE | BUTTON | SCANCODE | BUTTON |
 |:---:|:---:|:---:|:---:|:---:|:---:|
+|  |  |  |  |  |  |
 | 1 | ESCAPE | 2 | 1 | 3 | 2 | 
 | 4 | 3 | 5 | 4 | 6 | 5 | 
 | 7 | 6 | 8 | 7 | 9 | 8 | 
@@ -47,7 +48,7 @@
 |  |  |  |  |  |  | 
 | 0x110 | MOUSE_LEFT | 0x111 | MOUSE_RIGHT | 0x112 | MOUSE_MIDDLE |
 | 0x115 | MOUSE_FORWARD | 0x116 | MOUSE_BACK |  |  |
-|  |  |  |  |  |  | 
+|      |      |      |      |      |      | 
 | 0x130 | GAMEPAD_A | 0x131 | GAMEPAD_B | 0x132 | GAMEPAD_C | 
 | 0x133 | GAMEPAD_X | 0x134 | GAMEPAD_Y | 0x135 | GAMEPAD_Z | 
 |  |  |  |  |  |  | 
