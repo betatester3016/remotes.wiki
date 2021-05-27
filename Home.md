@@ -14,6 +14,6 @@
 
    1. Appendix 1: NEC Configuration file
    2. Appendix 2: Scan Code Table of Commonly Used Keys
-   3. Appendix 4: remote.conf key file configuration
+   3. Appendix 3: remote.conf key file configuration
 
 
