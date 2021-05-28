@@ -1,5 +1,7 @@
-## ![ce_logo_small](https://user-images.githubusercontent.com/49594656/119924391-17e72f00-bf39-11eb-9213-abec8297bcc4.png)
+## ![ce_logo_small](https://user-images.githubusercontent.com/49594656/119926487-22a3c300-bf3d-11eb-9462-3e0e335c1e2e.png) <br /> by [Portisch](https://discourse.coreelec.org/u/portisch/summary)
 
+| The information contained within this document is for use with CoreELEC 19 ONLY! |
+|---| 
 
 ### This HowTo applies to following devices:
 
@@ -30,7 +32,7 @@ Press now the desired button for wake up on your IR remote. If the decoded proto
 
 Add this values in your config.ini and reboot. On next suspend/power off you should be able to wake up the device with your previously scanned IR code.
 
-**Since 20210219 (name).remotewakeup user file is supported in CoreELEC-19:**
+**Since 2021 02 19 (name).remotewakeup user file is supported in CoreELEC-19:**
 
 Just place your custom IR wakeup code in a new file in /storage/.config.
 
@@ -87,5 +89,3 @@ Then edit the config.ini with your preferred editor like vi or nano:
 After saving type:
 
        sync && reboot
-
-Contributed by: [Portisch](https://discourse.coreelec.org/u/portisch/summary)
