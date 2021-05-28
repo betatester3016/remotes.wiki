@@ -12,7 +12,7 @@
 
 ### Use predefined IR wake up code
 
-There is a list of predefined IR power codes available in CoreELEC settings.
+There is a list of predefined IR power codes available in **CoreELEC settings**.
 
 Navigate to: Settings / CoreELEC / Hardware / IR Remote Power Code
 
@@ -22,11 +22,11 @@ Navigate to: Settings / CoreELEC / Hardware / IR Remote Power Code
 
 Sometimes there is no matching IR power code predefined. Use this option to find your unique IR power code.
 
-As CoreELEC uses meson-ir by default you are able to scan your IR remote wakeup code and apply it to your config.ini
+As CoreELEC uses meson-ir by default you are able to scan your IR remote wakeup code and apply it to your **config.ini**
  
 If you use meson-remote you have to temporary remove any **remote.conf** located in: 
 
-      /flash/ 
+      /flash/
 
 and, or, 
 
@@ -54,7 +54,7 @@ Add this values in your **config.ini** and reboot. On next suspend/power off you
 | **Since 2021-FEB-19 (name).remotewakeup user file is supported in CoreELEC-19:** |
 |---|  
 
-Just place your custom IR wakeup code in a new file in /storage/.config.
+Just place your custom IR wakeup code in a new file in **/storage/.config**.
 
 ### Example (H96Pro+ remote)
 
@@ -94,7 +94,7 @@ The received IR pulses will be printed to the kernel console and can be read by 
 
 ### Edit config.ini
 
-The easiest way is to insert your eMMC/SD card to a PC and edit the values remotewakeup, decode_type and remotewakeupmask in the config.ini file by a unix compatible file editor.
+The easiest way is to insert your eMMC/SD card to a PC and edit the values **remotewakeup**, **decode_type** and **remotewakeupmask** in the **config.ini** file by a unix compatible file editor.
 
 ### The second way is to update via SSH.
 
