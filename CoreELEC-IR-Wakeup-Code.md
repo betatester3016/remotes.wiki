@@ -16,7 +16,7 @@ There is a list of predefined IR power codes available in CoreELEC settings.
 
 Navigate to: Settings / CoreELEC / Hardware / IR Remote Power Code
 
-<img src="https://user-images.githubusercontent.com/49594656/119929768-baa4ab00-bf43-11eb-87be-7fd2b3217cc2.png" alt="CoreELEC Configuration Menu" width="638" height="500">
+![Untitled-1](https://user-images.githubusercontent.com/49594656/119930656-74e8e200-bf45-11eb-8650-ab884326ecb5.png)
 
 ### Obtain IR wake up code by command line
 
