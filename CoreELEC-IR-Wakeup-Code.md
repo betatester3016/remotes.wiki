@@ -24,7 +24,7 @@ Sometimes there is no matching IR power code predefined. Use this option to find
 
 As CoreELEC uses meson-ir by default you are able to scan your IR remote wakeup code and apply it to your config.ini
  
-If you use meson-remote you have to temporary remove any remote.conf located in: 
+If you use meson-remote you have to temporary remove any **remote.conf** located in: 
 
       /flash/ 
 
@@ -34,7 +34,7 @@ and, or,
 
 After a reboot the meson-ir device will be active.
 
-Firstly you need to SSH into your device and then stop the Kodi and eventlircd services:
+Firstly you need to SSH into your device and then stop the **Kodi** and **eventlircd** services:
 
      systemctl stop kodi
      systemctl stop eventlircd
@@ -47,9 +47,10 @@ Press now the desired button for wake up on your IR remote. If the decoded proto
 
      Received IRMP code: remotewakeup='0xbf40fe01', decode_type='0x0', remotewakeupmask='0xffffffff'
 
-Add this values in your config.ini and reboot. On next suspend/power off you should be able to wake up the device with your previously scanned IR code.
+Add this values in your **config.ini** and reboot. On next suspend/power off you should be able to wake up the device with your previously scanned IR code.
 
-**Since 2021 02 19 (name).remotewakeup user file is supported in CoreELEC-19:**
+| **Since 2021-FEB-19 (name).remotewakeup user file is supported in CoreELEC-19:** |
+|---|  
 
 Just place your custom IR wakeup code in a new file in /storage/.config.
 
@@ -95,11 +96,11 @@ The easiest way is to insert your eMMC/SD card to a PC and edit the values remot
 
 ### The second way is to update via SSH.
 
-Make /flash writable:
+Make **/flash** writable:
 
        mount -o rw,remount /flash
 
-Then edit the config.ini with your preferred editor like vi or nano:
+Then edit the **config.ini** with your preferred editor like vi or nano:
 
        nano /flash/config.ini
 
