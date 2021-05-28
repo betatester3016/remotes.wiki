@@ -1,4 +1,4 @@
-## ![ce_logo_small](https://user-images.githubusercontent.com/49594656/119926487-22a3c300-bf3d-11eb-9462-3e0e335c1e2e.png) <br /> by [Portisch](https://discourse.coreelec.org/u/portisch/summary)
+## ![ce_logo](https://user-images.githubusercontent.com/49594656/119928723-c7280400-bf41-11eb-9e42-7260f28facdd.png) <br /> by [Portisch](https://discourse.coreelec.org/u/portisch/summary)
 
 | **The information contained within this document applies to CoreELEC 19 ONLY!** |
 |---| 
