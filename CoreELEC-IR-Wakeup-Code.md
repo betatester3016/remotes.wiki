@@ -49,6 +49,8 @@ Press now the desired button for wake up on your IR remote. If the decoded proto
 
 Add this values in your **config.ini** and reboot. On next suspend/power off you should be able to wake up the device with your previously scanned IR code.
 
+---
+
 | **Since 2021-FEB-19 (name).remotewakeup user file is supported in CoreELEC-19:** |
 |---|  
 
