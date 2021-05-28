@@ -30,7 +30,7 @@ If you use meson-remote you have to temporary remove any **remote.conf** located
 
 and, or, 
 
-     /storage/.config
+     /storage/.config/
 
 After a reboot the meson-ir device will be active.
 
