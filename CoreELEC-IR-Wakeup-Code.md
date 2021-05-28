@@ -78,7 +78,7 @@ please force first meson-ir modus by touch a file like this:
 
        /storage/.config/remote.force_meson_ir
 
-After a reboot the command above should work. When the code got decoded the touched file can be deleted to be able to use meson-remote again.
+After a reboot the command above should work. When **the code got decoded the touched file can be deleted** to be able to use meson-remote again.
 
 If the decoded protocol is not implemented you will receive a message like this:
 
@@ -90,7 +90,7 @@ If you receive nothing at all you will need to debug the IR pulses to detect the
 
        echo 2 > /sys/module/rc_core/parameters/debug
 
-The received IR pulses will be printed to the kernel console and can be read by entering dmesg.
+The received IR pulses will be printed to the kernel console and can be read by entering **dmesg**.
 
 ### Edit config.ini
 
