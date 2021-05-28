@@ -98,7 +98,7 @@ The easiest way is to insert your eMMC/SD card to a PC and edit the values **rem
 
 ### The second way is to update via SSH.
 
-Make **/flash** writable:
+Make **/flash/** writable:
 
        mount -o rw,remount /flash
 
