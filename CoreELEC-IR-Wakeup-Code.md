@@ -1,4 +1,4 @@
-## ![ce_logo](https://user-images.githubusercontent.com/49594656/119928723-c7280400-bf41-11eb-9e42-7260f28facdd.png)(https://discourse.coreelec.org/u/portisch/summary)
+## ![ce_logo](https://user-images.githubusercontent.com/49594656/119928723-c7280400-bf41-11eb-9e42-7260f28facdd.png)
 
 | **The information contained within this document applies to CoreELEC 19 ONLY!** |
 |---| 
@@ -10,12 +10,29 @@
     Odroid HC4
     Amlogic devices with bl301 injection
 
+### Use predefined IR wake up code
+
+There is a list of predefined IR power codes available in CoreELEC settings.
+
+Navigate to: Settings / CoreELEC / Hardware / IR Remote Power Code
+
+<img src="https://user-images.githubusercontent.com/49594656/119929768-baa4ab00-bf43-11eb-87be-7fd2b3217cc2.png" alt="alt text" width="638" height="500">
 
 ### Obtain IR wake up code by command line
 
 Sometimes there is no matching IR power code predefined. Use this option to find your unique IR power code.
 
-As CoreELEC uses meson-ir by default you are able to scan your IR remote wakeup code and apply it to your config.ini. If you use meson-remote you have to temporary remove any remote.conf located in /flash/ and/or /storage/.config. After a reboot the meson-ir device will be active.
+As CoreELEC uses meson-ir by default you are able to scan your IR remote wakeup code and apply it to your config.ini
+ 
+If you use meson-remote you have to temporary remove any remote.conf located in: 
+
+      /flash/ 
+
+and, or, 
+
+     /storage/.config
+
+After a reboot the meson-ir device will be active.
 
 Firstly you need to SSH into your device and then stop the Kodi and eventlircd services:
 
@@ -90,4 +107,4 @@ After saving type:
 
        sync && reboot
 ---
-[Portisch](https://discourse.coreelec.org/u/portisch/summary)
+By [`Portisch`](https://discourse.coreelec.org/u/portisch/summary)
