@@ -53,7 +53,7 @@ Add this values in your config.ini and reboot. On next suspend/power off you sho
 
 Just place your custom IR wakeup code in a new file in /storage/.config.
 
-**Example H96Pro+ remote **
+### Example (H96Pro+ remote)
 
 Filename: 
 
