@@ -8,7 +8,8 @@
 
    1. General configuration items 
    2. Key mapping table 
-   3. Mouse direction table 
+   3. Mouse direction table
+   4. Custom mapping table
 
 3. SAMPLE
 
