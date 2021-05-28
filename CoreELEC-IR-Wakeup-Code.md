@@ -1,4 +1,4 @@
-## ![ce_logo](https://user-images.githubusercontent.com/49594656/119928723-c7280400-bf41-11eb-9e42-7260f28facdd.png) <br /> by [Portisch](https://discourse.coreelec.org/u/portisch/summary)
+## ![ce_logo](https://user-images.githubusercontent.com/49594656/119928723-c7280400-bf41-11eb-9e42-7260f28facdd.png)(https://discourse.coreelec.org/u/portisch/summary)
 
 | **The information contained within this document applies to CoreELEC 19 ONLY!** |
 |---| 
@@ -89,3 +89,5 @@ Then edit the config.ini with your preferred editor like vi or nano:
 After saving type:
 
        sync && reboot
+---
+[Portisch](https://discourse.coreelec.org/u/portisch/summary)
