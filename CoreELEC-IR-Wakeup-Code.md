@@ -1,4 +1,4 @@
-## ![ce_logo](https://user-images.githubusercontent.com/49594656/119928723-c7280400-bf41-11eb-9e42-7260f28facdd.png)
+## ![ce_logo](https://user-images.githubusercontent.com/49594656/120059476-7387ea00-c017-11eb-94ed-b1411e592e93.png)
 
 | **The information contained within this document applies to CoreELEC ONLY!** |
 |---| 
