@@ -10,6 +10,14 @@
    *  Odroid HC4
    *  Amlogic devices with bl301 injection
 
+### Index
+
+1. [Using a predefined IR wakeup code](https://github.com/betatester3016/remotes/wiki/CoreELEC-IR-Wakeup-Code/_edit#1-using-a-predefined-ir-wakeup-code)
+2. [Obtaining the power code via SSH](https://github.com/betatester3016/remotes/wiki/CoreELEC-IR-Wakeup-Code/_edit#2-obtaining-the-power-code-via-ssh)
+3. [Using a remotewakeup user file](https://github.com/betatester3016/remotes/wiki/CoreELEC-IR-Wakeup-Code/_edit#3-using-a-remotewakeup-user-file)
+4. [Error messages](https://github.com/betatester3016/remotes/wiki/CoreELEC-IR-Wakeup-Code/_edit#4-error-messages)
+5. [Editing config.ini](https://github.com/betatester3016/remotes/wiki/CoreELEC-IR-Wakeup-Code/_edit#5-editing-configini)
+
 ### 1. Using a predefined IR wakeup code
 
 CoreELEC comes with a list of predefined IR power codes. There are codes are for:
@@ -30,7 +38,7 @@ This option can be accessed by navigating to:
 
 ![Untitled-1](https://user-images.githubusercontent.com/49594656/119930656-74e8e200-bf45-11eb-8650-ab884326ecb5.png)
 
-### 2. Obtaining the power code with SSH
+### 2. Obtaining the power code via SSH
 
 If there is no matching IR power code predefined, this option can be used to find the devices unique IR power code.
 
@@ -62,8 +70,6 @@ On the remote, press a preferred button to wake up the IR remote. If the decoded
 Enter these values to the **config.ini** file.
 
 On the next suspend/power off, the device should now be able to wake up by pressing the preferred button with the previously scanned IR code.
-
----
 
 ### 3. Using a remotewakeup user file
 
