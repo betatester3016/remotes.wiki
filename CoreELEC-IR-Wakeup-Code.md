@@ -3,13 +3,6 @@
 | **The information contained within this document applies to CoreELEC ONLY!** |
 |---| 
 
-### This how-to applies to following devices:
-
-   *  Odroid N2
-   *  Odroid C4
-   *  Odroid HC4
-   *  Amlogic devices with bl301 injection
-
 ### Index
 
 1. [Using a predefined IR wakeup code](https://github.com/betatester3016/remotes/wiki/CoreELEC-IR-Wakeup-Code/_edit#1-using-a-predefined-ir-wakeup-code)
@@ -17,6 +10,13 @@
 3. [Using a remotewakeup user file](https://github.com/betatester3016/remotes/wiki/CoreELEC-IR-Wakeup-Code/_edit#3-using-a-remotewakeup-user-file)
 4. [Error messages](https://github.com/betatester3016/remotes/wiki/CoreELEC-IR-Wakeup-Code/_edit#4-error-messages)
 5. [Editing config.ini](https://github.com/betatester3016/remotes/wiki/CoreELEC-IR-Wakeup-Code/_edit#5-editing-configini)
+
+### This how-to applies to following devices:
+
+   *  Odroid N2
+   *  Odroid C4
+   *  Odroid HC4
+   *  Amlogic devices with bl301 injection
 
 ### 1. Using a predefined IR wakeup code
 
