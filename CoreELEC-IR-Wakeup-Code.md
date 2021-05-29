@@ -3,14 +3,6 @@
 | **The information contained within this document applies to CoreELEC ONLY!** |
 |---| 
 
-### Index
-
-1. [Using a predefined IR wakeup code](https://github.com/betatester3016/remotes/wiki/CoreELEC-IR-Wakeup-Code/_edit#1-using-a-predefined-ir-wakeup-code)
-2. [Obtaining the power code via SSH](https://github.com/betatester3016/remotes/wiki/CoreELEC-IR-Wakeup-Code/_edit#2-obtaining-the-power-code-via-ssh)
-3. [Using a remotewakeup user file](https://github.com/betatester3016/remotes/wiki/CoreELEC-IR-Wakeup-Code/_edit#3-using-a-remotewakeup-user-file)
-4. [Error messages](https://github.com/betatester3016/remotes/wiki/CoreELEC-IR-Wakeup-Code/_edit#4-error-messages)
-5. [Editing config.ini](https://github.com/betatester3016/remotes/wiki/CoreELEC-IR-Wakeup-Code/_edit#5-editing-configini)
-
 ### This how-to applies to following devices:
 
    *  Odroid N2
