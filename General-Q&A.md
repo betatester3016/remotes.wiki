@@ -4,7 +4,7 @@ Troubleshooting steps:
 
 1. Remove all instances of Meson_IR and AmRemote configuration files on /storage and /flash partition.
    To make /flash accessible run in ssh:
-`mount -o remount,rw /flash `
+`mount -o remount,rw /flash`
 OR
 remove SD/Emmc and use a PC.
 
