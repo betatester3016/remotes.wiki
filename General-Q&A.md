@@ -21,28 +21,5 @@ remove SD/Emmc and use a PC.
 `ir-keytable -p NEC,RC-5,RC-6,JVC,SONY -t`
 `ir-keytable -u`
 `ir-keytable -u -v`
+
 If there is still no output on console when pushing buttons on the remote, the IR transmitter/receiver is most likely incompatible or broken.
-
-
-
-
-
-
-
-Message wiki
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
