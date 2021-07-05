@@ -23,3 +23,19 @@ remove SD/Emmc and use a PC.
 `ir-keytable -u -v`
 
 If there is still no output on console when pushing buttons on the remote, the IR transmitter/receiver is most likely incompatible or broken.
+
+`ir-keytable -u` do start the `IRMP` decoder what have most of known IR protocols. so if you still do not get an signal something else is broken.
+
+test the ir remote: with mobile phone check if there is the IR transmitting LED flashing when pressing keys at the remote.
+
+also these files need to be removed to "reset" the decoder status:
+
+`/flash/remote.disable`
+`/storage/.config/remote.disable`
+
+and/or the meson-ir can be forced by:
+
+`/flash/remote.force_meson_ir`
+`/storage/.config/remote.force_meson_ir`
+
+so the remote config should be able to stay in config folders
