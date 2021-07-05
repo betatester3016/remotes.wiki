@@ -1,4 +1,4 @@
-Question:  I'm trying read IR codes and when sending command ir-keytable -t I'm getting /sys/class/rc/: No such file or directory No devices found
+Question:  I'm trying read IR codes and when sending command `ir-keytable -t` I'm getting `/sys/class/rc/: No such file or directory No devices found`
 
 Troubleshooting steps:
 
