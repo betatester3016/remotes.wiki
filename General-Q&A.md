@@ -32,22 +32,22 @@ When trying read IR key codes by executing the command `ir-keytable -t`, I recei
 6. Try:
 
 `ir-keytable -p NEC,RC-5,RC-6,JVC,SONY -t` <br />
-`ir-keytable -u` <br />
+`ir-keytable -u` (1) <br />
 `ir-keytable -u -v` <br />
-
-
-   **NOTE**: `ir-keytable -u` does start the `IRMP` decoder which has most of the known IR protocols. 
 
 7. Another way is to "reset" the decoder status by removing these files:
 
 `/flash/remote.disable` <br />
 `/storage/.config/remote.disable`
 
-8. Meson-ir also can be forced by touching:
+8. Meson-ir also can be forced by touching (2):
 
 `/flash/remote.force_meson_ir` <br />
 `/storage/.config/remote.force_meson_ir`
 
-**NOTE**: this should make the presence of a remote.conf irrelevant.
+  **NOTES**: 
+
+(1) `ir-keytable -u` starts the `IRMP` decoder containing most of the known IR protocols. <br />
+(2) this should make the presence of (a) remote configuration file(s) irrelevant.
 
 _If there is still no output on the console when pushing buttons on the remote, it is likely the IR transmitter is incompatible or the receiver broken_.
