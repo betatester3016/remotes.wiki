@@ -2,40 +2,54 @@ Question:  I'm trying read IR codes and when sending command `ir-keytable -t` I'
 
 Troubleshooting steps:
 
-1. Remove all instances of Meson_IR and AmRemote configuration files on /storage and /flash partition.
+1. Test the IR remote with a mobile phone.
+   
+   Turn on the mobile phone camera and point it at the remote sensor. Push a remote button. If the IR transmitter LED turns on when pressing a remote key, the remote is functional.
+
+![IR Emitter Test](https://user-images.githubusercontent.com/49594656/124531508-45df4f00-ddd4-11eb-8237-a94d1686fabf.png)
+
+2. Remove all instances of Meson_IR and AmRemote configuration files on /storage and /flash partition.
+
    To make /flash accessible run in ssh:
+
 `mount -o remount,rw /flash`
-OR
-remove SD/Emmc and use a PC.
 
-2. Reboot / restart / startup the device once all configuration files have been removed.
+   OR
 
-3. ssh into device:
+   remove SD/Emmc and use a PC.
+
+3. Reboot / restart / startup the device once all configuration files have been removed.
+
+4. ssh into device:
+
 `ssh root@<ip_of_device>`
 
-4. Stop kodi and eventlircd:
-`systemctl stop kodi`
-`systemctl stop eventlircd`
+5. Stop kodi and eventlircd:
 
-5. Try:
-`ir-keytable -p NEC,RC-5,RC-6,JVC,SONY -t`
-`ir-keytable -u`
-`ir-keytable -u -v`
+`systemctl stop kodi` <br />
+`systemctl stop eventlircd` <br />
 
-If there is still no output on console when pushing buttons on the remote, the IR transmitter/receiver is most likely incompatible or broken.
+6. Try:
 
-`ir-keytable -u` do start the `IRMP` decoder what have most of known IR protocols. so if you still do not get an signal something else is broken.
+`ir-keytable -p NEC,RC-5,RC-6,JVC,SONY -t` <br />
+`ir-keytable -u` <br />
+`ir-keytable -u -v` <br />
 
-test the ir remote: with mobile phone check if there is the IR transmitting LED flashing when pressing keys at the remote.
 
-also these files need to be removed to "reset" the decoder status:
+   **NOTE**: `ir-keytable -u` does start the `IRMP` decoder which has most of the known IR protocols. 
 
-`/flash/remote.disable`
+7. Another way is to "reset" the decoder status by removing these files:
+
+`/flash/remote.disable` <br />
 `/storage/.config/remote.disable`
 
-and/or the meson-ir can be forced by:
+   OR 
 
-`/flash/remote.force_meson_ir`
+   meson-ir can be forced by:
+
+`/flash/remote.force_meson_ir` <br />
 `/storage/.config/remote.force_meson_ir`
 
-so the remote config should be able to stay in config folders
+**NOTE**: this should make the presence of a remote.conf irrelevant.
+
+_If there is still no output on the console when pushing buttons on the remote, it is likely the IR transmitter is incompatible or the receiver broken_.
