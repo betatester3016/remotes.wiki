@@ -1,8 +1,10 @@
-Question:  I'm trying read IR codes and when sending command `ir-keytable -t` I'm getting `/sys/class/rc/: No such file or directory No devices found`
+## Question:
 
-Troubleshooting steps:
+When trying read IR key codes by executing the command `ir-keytable -t`, I receive a: `/sys/class/rc/: No such file or directory. No devices found` error.
 
-1. Test the IR remote with a mobile phone.
+## Troubleshooting steps:
+
+1. **Test the IR remote with a mobile phone.**
    
    Turn on the mobile phone camera and point it at the remote sensor. Push a remote button. If the IR transmitter LED turns on when pressing a remote key, the remote is functional.
 
@@ -10,9 +12,7 @@ Troubleshooting steps:
 
 2. Remove all instances of Meson_IR and AmRemote configuration files on /storage and /flash partition.
 
-   To make /flash accessible run in ssh:
-
-`mount -o remount,rw /flash`
+   To make /flash accessible run in ssh: `mount -o remount,rw /flash`
 
    OR
 
@@ -43,9 +43,7 @@ Troubleshooting steps:
 `/flash/remote.disable` <br />
 `/storage/.config/remote.disable`
 
-   OR 
-
-   meson-ir can be forced by:
+8. Meson-ir also can be forced by touching:
 
 `/flash/remote.force_meson_ir` <br />
 `/storage/.config/remote.force_meson_ir`
