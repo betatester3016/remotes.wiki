@@ -56,6 +56,14 @@ If a security waring shows:
 
 ![putty3](https://user-images.githubusercontent.com/49594656/125179556-c6c38f80-e1b4-11eb-9fa4-5d79831b2d4d.png)
 
+In the terminal run:
+
+> systemctl stop kodi <br /> systemctl stop eventlircd <br /> ir-keytable -u
+
+Now press the button
+
+![power2](https://user-images.githubusercontent.com/49594656/125179712-7ea56c80-e1b6-11eb-997d-0dc5caa943d2.png)
+
 `````
 ##############################################
 #                  CoreELEC                  #
