@@ -74,7 +74,7 @@ Protocols changed to irmp
 Waiting for IRMP decode event. Please, press CTRL-C to abort.
 ```
 
-Now press the button
+Now press the remote power button
 
 ![power2](https://user-images.githubusercontent.com/49594656/125179712-7ea56c80-e1b6-11eb-997d-0dc5caa943d2.png)
 
