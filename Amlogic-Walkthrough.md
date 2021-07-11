@@ -1,6 +1,8 @@
 ## Abstract:
 
-This step by step tutorial shows how to create a remote.conf from scatch by using a PC, SSH, and a LAN
+This step by step tutorial shows how to create a remote.conf for a Tanix Factory Remote from scatch by using a PC, SSH, and a LAN.
+
+![image](https://user-images.githubusercontent.com/49594656/125179332-5cf6b600-e1b3-11eb-97b8-cb03eac8eccd.png)
 
 ## Requirements:
 
