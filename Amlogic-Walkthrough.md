@@ -128,10 +128,46 @@ Proceed for each key on the remote.
 ## Entering everything in remote.conf
 
 ```
-# amlogic NEC remote * Tanix Factory Remote
+#
+# *********************************************************************************************************
+#       this file is configuration for each factory remote device
+#
+# 	work_mode	  0 :software mode  1 :hardware mode
+#	repeat_enable	  0 :disable repeat 1 :enable repeat
+#
+#	factory_code      each device has it's unique factory code.
+#			  pattern:custom_code(16bit)+index_code(16bit)
+#			  examble: 0xff000001 = 0xff00(custom cod)  0001 (index)
+#
+#	release_delay	  unit:ms.release will report from kernel to user layer after this period of time
+#			  from press or repeat triggered.
+#
+#	debug_enable      0 :debug disable  1 :debug disable
+#
+# SW MODE:
+#
+#	bit_count	  how many bits in each frame
+#	tw_leader_act	  time window for leader active
+#	tw_bit0		  time window for bit0 time.
+#	tw_bit1		  time window for bit1 time
+#	tw_repeat_leader  time window for repeat leader
+#
+# REG
+#
+#	reg_base_gen	  set value for PREG_IR_DEC_BASE_GEN
+#	reg_control	  set value for PREG_IR_DEC_CONTROL
+#	reg_leader_act	  set value for PREG_IR_DEC_LEADER_ACTIVE
+#	reg_leader_idle	  set value for PREG_IR_DEC_LEADER_IDLE
+#	reg_repeat_leader set value for PREG_IR_DEC_REPEAT_IDLE
+#	reg_bit0_time	  set value for PREG_IR_DEC_BIT0_TIME
+#
+# *********************************************************************************************************
+#
+# amlogic NEC remote * Tanix Factory Remote for all TX devices
+#
 
 factory_code    = 0x40400001
-# preset values
+
 work_mode       = 0
 repeat_enable   = 1
 repeat_delay    = 130
@@ -139,21 +175,19 @@ repeat_peroid   = 120
 release_delay   = 20
 debug_enable    = 1
 
-fn_key_scancode    = 0x47
-left_key_scancode  = 0x10
-right_key_scancode = 0x11
-up_key_scancode    = 0x0b
-down_key_scancode  = 0x0e
-ok_key_scancode    = 0x0d
+fn_key_scancode    = 0x47     # KEY_PLAYPAUSE <=> MOUSE
+left_key_scancode  = 0x10     # KEY_LEFT
+right_key_scancode = 0x11     # KEY_RIGHT
+up_key_scancode    = 0x0b     # KEY_UP
+down_key_scancode  = 0x0e     # KEY_DOWN
+ok_key_scancode    = 0x0d     # KEY_ENTER
 
 mouse_begin
-		0 0x10
-		1 0x11
-		2 0x0b
-		3 0x0e
+		0 0x10     # KEY_LEFT
+		1 0x11     # KEY_RIGHT
+		2 0x0b     # KEY_UP
+		3 0x0e     # KEY_DOWN
 mouse_end
-
-# end of preset values
 
 key_begin
 
@@ -184,8 +218,8 @@ key_begin
     0x09 10  # KEY_9
     0x00 11  # KEY_0
 
-    0x53 119 # KEY_MEDIA_PAUSE
-    0x44 52  # KEY_O (SHOW MEDIA CODEC)
+    0x53 119 # KEY_MEDIA_PAUSE (MOUSE)
+    0x44 52  # KEY_O <X] (SHOW CODEC INFO)
 
 key_end
 
@@ -220,8 +254,8 @@ repeat_key_begin
     0x09 10  # KEY_9
     0x00 11  # KEY_0
 
-    0x53 119 # KEY_MEDIA_PAUSE
-    0x44 52  # KEY_O (SHOW MEDIA CODEC)
+    0x53 119 # KEY_MEDIA_PAUSE (MOUSE)
+    0x44 52  # KEY_O <X] (SHOW CODEC INFO)
 
 repeat_key_end
 ```
