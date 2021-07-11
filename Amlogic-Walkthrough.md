@@ -43,7 +43,7 @@ Settings/CoreELEC/Services/SSH
 
 | IMPORTANT|
 | ---- |
-| Ensure the MS Windows PC and Android Set-top Box are both hard wired to, and receive their IP, Gateway and DNS from, the home router or modem. |
+| Ensure the MS Windows PC and Android Set-top Box are both hard wired to, and receiving their network settings automatically from, the [home router or modem](https://en.wikipedia.org/wiki/Wireless_router). |
 
 ## SSH into device
 
