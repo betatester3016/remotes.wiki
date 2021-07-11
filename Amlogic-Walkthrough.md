@@ -125,7 +125,7 @@ Proceed for each key on the remote.
 | 0xb8`47`4040 | 0x47 | 119 | KEY_PLAYPAUSE # MOUSE |
 | 0xf3`0c`4040 | 0x0c |  | KEY_BACKSPACE # <x] |
 
-## Entering everything in remote.conf
+## Entering the data in remote.conf
 
 ```
 #
