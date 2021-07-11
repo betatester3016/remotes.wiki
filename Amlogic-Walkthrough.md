@@ -4,12 +4,15 @@ This step by step tutorial shows how to create a remote.conf from scatch by usin
 
 ## Requirements:
 
-* PC with MS Windows
-* Android TV Set Top Box
-* Putty
-* Network Router or Modem
+* [PC with MS Windows](https://www.microsoft.com/)
+* [Putty](https://www.chiark.greenend.org.uk/~sgtatham/putty/latest.html)
+* [Android TV Set Top Box](https://en.wikipedia.org/wiki/Android_TV)
+* [Home Area Network](https://en.wikipedia.org/wiki/Home_network)
+* [CoreELEC](https://coreelec.org/) booting from (μ)SD Card or USB Flash Drive
 
 ## Preparations
+
+Boot CoreELEC and:
 
 **In Kodi**:
 
