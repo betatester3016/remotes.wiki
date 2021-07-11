@@ -1,0 +1,98 @@
+## Abstract:
+
+This step by step tutorial shows how to create a remote.conf from scatch by using a PC, SSH, and a LAN
+
+## Requirements:
+
+* PC with MS Windows
+* Android TV Set Top Box
+* Putty
+* Network Router or Modem
+
+## Preparations
+
+**In Kodi**:
+
+Change [settings](https://kodi.wiki/view/Settings) level to Advanced
+
+Goto
+
+Settings/Media/[General](https://kodi.wiki/view/Settings/Media/General) and enable: 
+
+ * Show hidden files and directories
+ * Allow file renaming and deletion
+
+**In** [**Kodi File Manager**](https://kodi.wiki/view/File_manager):
+
+ * add storage (screenshots 0-8 on device)
+
+**In CoreELEC**:
+
+Goto 
+
+Settings/CoreELEC/Services/SSH
+
+* Enable SSH
+
+(TO BE INSERTED: screenshot)
+
+
+| IMPORTANT|
+| ---- |
+| Ensure the PC and TV Box are both hard wired to, and receive their IP, Gateway and DNS from, the home router or modem. |
+
+## SSH into device
+
+![putty1](https://user-images.githubusercontent.com/49594656/125178655-9677f300-e1ac-11eb-96cb-df89ff4d655f.png)
+
+If a security waring shows:
+
+![putty2](https://user-images.githubusercontent.com/49594656/125178794-aba15180-e1ad-11eb-9da8-bee3bea5691a.png)
+
+
+
+`````
+##############################################
+#                  CoreELEC                  #
+#            https://coreelec.org            #
+##############################################
+
+CoreELEC (official): 19.2-Matrix_rc2 (Amlogic-ng.arm)
+CoreELEC:~ # systemctl stop kodi
+CoreELEC:~ # systemctl stop eventlircd
+CoreELEC:~ # ir-keytable -u
+Protocols changed to irmp
+Waiting for IRMP decode event. Please, press CTRL-C to abort.
+Received IRMP code: remotewakeup='0xb24d4040', decode_type='0x0', remotewakeupmask='0xffffffff'
+Received IRMP code: remotewakeup='0xb24d4040', decode_type='0x0', remotewakeupmask='0xffffffff'
+`````
+
+## Legend
+
+Received IRMP code: remotewakeup='`0xb24d4040`', decode_type='0x0', remotewakeupmask='0xffffffff'
+
+The code is structured as follows:
+
+| 0x | AA | BB | CCCC |
+| -- | -- | -- | ---- |
+| 0x | be | 4d | 4040 |
+
+On soc Amlogic only sections 0x, BB and CCCC are needed for remote.conf.
+
+0xBB is the key_code send by keypress.
+
+CCCC is the factory_code.
+
+`````
+#	factory_code      each device has it's unique factory code.
+#			  pattern: custom_code(16bit)+index_code(16bit)
+#			  example: 0xff000001 = 0xff00(custom cod) _ 0001 (index)
+`````
+
+## Putting it all together:
+
+| IRMP_code | factory_code | key_code |
+| -- | -- | ---- |
+| 0xb24d`4040` | 0x40400001 | |
+| `0x`b2`4d`4040 |  | 0x4d |
+ 
