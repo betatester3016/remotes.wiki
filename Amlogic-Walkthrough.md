@@ -60,11 +60,7 @@ In the terminal run:
 
 > systemctl stop kodi <br /> systemctl stop eventlircd <br /> ir-keytable -u
 
-Now press the button
-
-![power2](https://user-images.githubusercontent.com/49594656/125179712-7ea56c80-e1b6-11eb-997d-0dc5caa943d2.png)
-
-`````
+```
 ##############################################
 #                  CoreELEC                  #
 #            https://coreelec.org            #
@@ -76,9 +72,16 @@ CoreELEC:~ # systemctl stop eventlircd
 CoreELEC:~ # ir-keytable -u
 Protocols changed to irmp
 Waiting for IRMP decode event. Please, press CTRL-C to abort.
+```
+
+Now press the button
+
+![power2](https://user-images.githubusercontent.com/49594656/125179712-7ea56c80-e1b6-11eb-997d-0dc5caa943d2.png)
+
+```
 Received IRMP code: remotewakeup='0xb24d4040', decode_type='0x0', remotewakeupmask='0xffffffff'
 Received IRMP code: remotewakeup='0xb24d4040', decode_type='0x0', remotewakeupmask='0xffffffff'
-`````
+```
 
 ## Legend
 
@@ -96,11 +99,11 @@ On soc Amlogic only sections 0x, BB and CCCC are needed for remote.conf.
 
 CCCC is the factory_code.
 
-`````
+```
 #	factory_code      each device has it's unique factory code.
 #			  pattern: custom_code(16bit)+index_code(16bit)
 #			  example: 0xff000001 = 0xff00(custom cod) _ 0001 (index)
-`````
+```
 
 ## Putting it all together:
 
