@@ -101,34 +101,130 @@ Proceed for each key on the remote.
 | IRPM_code | key_code | event_code | key_function |
 | :--: | :--: | :--: | :--: |
 | 0xb2`4d`4040 | 0x4d | 116 | KEY_POWER |
-| 0xbc`43`4040 | 0x43 |  | KEY_MUTE |
-| 0xe8`17`4040 | 0x17 |  | KEY_VOLUMEDOWN |
-| 0xe7`18`4040 | 0x18 |  | KEY_VOLUMEUP |
-| 0xf4`0b`4040 | 0x0b |  | KEY_UP |
-| 0xf1`0e`4040 | 0x0e |  | KEY_DOWN |
-| 0xef`10`4040 | 0x10 |  | KEY_LEFT |
-| 0xee`11`4040 | 0x11 |  | KEY_RIGHT |
-| 0xf2`0d`4040 | 0x0d |  | KEY_ENTER |
-| 0xe5`1a`4040 | 0x1a |  | KEY_HOME |
-| 0xba`45`4040 | 0x45 |  | KEY_MENU |
-| 0xbd`42`4040 | 0x42 |  | KEY_BACK |
-| 0xfe`01`4040 | 0x01 |  | KEY_1 |
-| 0xfd`02`4040 | 0x02 |  | KEY_2 |
-| 0xfc`03`4040 | 0x03 |  | KEY_3 |
-| 0xfb`04`4040 | 0x04 |  | KEY_4 |
-| 0xfa`05`4040 | 0x05 |  | KEY_5 |
-| 0xf9`06`4040 | 0x06 |  | KEY_6 |
-| 0xf8`07`4040 | 0x07 |  | KEY_7 |
-| 0xf7`08`4040 | 0x08 |  | KEY_8 |
-| 0xf6`09`4040 | 0x09 |  | KEY_9 |
-| 0xff`00`4040 | 0x00 |  | KEY_0 |
-| 0xb8`47`4040 | 0x47 |  | KEY_PLAYPAUSE # MOUSE |
+| 0xbc`43`4040 | 0x43 | 113 | KEY_MUTE |
+| 0xe8`17`4040 | 0x17 | 114 | KEY_VOLUMEDOWN |
+| 0xe7`18`4040 | 0x18 | 115 | KEY_VOLUMEUP |
+| 0xf4`0b`4040 | 0x0b | 103 | KEY_UP |
+| 0xf1`0e`4040 | 0x0e | 108 | KEY_DOWN |
+| 0xef`10`4040 | 0x10 | 105 | KEY_LEFT |
+| 0xee`11`4040 | 0x11 | 105 | KEY_RIGHT |
+| 0xf2`0d`4040 | 0x0d | 97 | KEY_ENTER |
+| 0xe5`1a`4040 | 0x1a | 102 | KEY_HOME |
+| 0xba`45`4040 | 0x45 | 125 | KEY_MENU |
+| 0xbd`42`4040 | 0x42 | 1 | KEY_BACK |
+| 0xfe`01`4040 | 0x01 | 2 | KEY_1 |
+| 0xfd`02`4040 | 0x02 | 3 | KEY_2 |
+| 0xfc`03`4040 | 0x03 | 4 | KEY_3 |
+| 0xfb`04`4040 | 0x04 | 5 | KEY_4 |
+| 0xfa`05`4040 | 0x05 | 6 | KEY_5 |
+| 0xf9`06`4040 | 0x06 | 7 | KEY_6 |
+| 0xf8`07`4040 | 0x07 | 8 | KEY_7 |
+| 0xf7`08`4040 | 0x08 | 9 | KEY_8 |
+| 0xf6`09`4040 | 0x09 | 10 | KEY_9 |
+| 0xff`00`4040 | 0x00 | 11 | KEY_0 |
+| 0xb8`47`4040 | 0x47 | 119 | KEY_PLAYPAUSE # MOUSE |
 | 0xf3`0c`4040 | 0x0c |  | KEY_BACKSPACE # <x] |
 
 ## Entering everything in remote.conf
 
+```
+# amlogic NEC remote * Tanix Factory Remote
 
+factory_code    = 0x40400001
+# preset values
+work_mode       = 0
+repeat_enable   = 1
+repeat_delay    = 130
+repeat_peroid   = 120
+release_delay   = 20
+debug_enable    = 1
 
+fn_key_scancode    = 0x47
+left_key_scancode  = 0x10
+right_key_scancode = 0x11
+up_key_scancode    = 0x0b
+down_key_scancode  = 0x0e
+ok_key_scancode    = 0x0d
+
+mouse_begin
+		0 0x10
+		1 0x11
+		2 0x0b
+		3 0x0e
+mouse_end
+
+# end of preset values
+
+key_begin
+
+    0x4d 116 # KEY_POWER
+    0x43 113 # KEY_MUTE
+
+    0x17 114 # KEY_VOLUMEDOWN
+    0x18 115 # KEY-VOLUMEUP
+
+    0x0b 103 # KEY_UP
+    0x0e 108 # KEY_DOWN
+    0x10 105 # KEY_LEFT
+    0x11 106 #KEY_RIGHT
+    0x0d 97  #KEY_ENTER
+
+    0x1a 102 # KEY_HOME
+    0x45 125 # KEY_MENU
+    0x42 1   # KEY_BACK
+
+    0x01 2   # KEY_1 
+    0x02 3   # KEY_2
+    0x03 4   # KEY_3
+    0x04 5   # KEY_4
+    0x05 6   # KEY_5
+    0x06 7   # KEY_6
+    0x07 8   # KEY_7
+    0x08 9   # KEY_8
+    0x09 10  # KEY_9
+    0x00 11  # KEY_0
+
+    0x53 119 # KEY_MEDIA_PAUSE
+    0x44 52  # KEY_O (SHOW MEDIA CODEC)
+
+key_end
+
+# repeat key codes
+
+repeat_key_begin
+
+    0x4d 116 # KEY_POWER
+    0x43 113 # KEY_MUTE
+
+    0x17 114 # KEY_VOLUMEDOWN
+    0x18 115 # KEY-VOLUMEUP
+
+    0x0b 103 # KEY_UP
+    0x0e 108 # KEY_DOWN
+    0x10 105 # KEY_LEFT
+    0x11 106 #KEY_RIGHT
+    0x0d 97  #KEY_ENTER
+
+    0x1a 102 # KEY_HOME
+    0x45 125 # KEY_MENU
+    0x42 1   # KEY_BACK
+
+    0x01 2   # KEY_1 
+    0x02 3   # KEY_2
+    0x03 4   # KEY_3
+    0x04 5   # KEY_4
+    0x05 6   # KEY_5
+    0x06 7   # KEY_6
+    0x07 8   # KEY_7
+    0x08 9   # KEY_8
+    0x09 10  # KEY_9
+    0x00 11  # KEY_0
+
+    0x53 119 # KEY_MEDIA_PAUSE
+    0x44 52  # KEY_O (SHOW MEDIA CODEC)
+
+repeat_key_end
+```
 
 
 
