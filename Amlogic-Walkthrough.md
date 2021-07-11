@@ -87,10 +87,49 @@ CCCC is the factory_code.
 #			  example: 0xff000001 = 0xff00(custom cod) _ 0001 (index)
 ```
 
+Now that the factory code has been found, it is time to link the corresponding event_code has to be found in [input-event-codes.sh](https://github.com/CoreELEC/remotes/blob/0618fae7f42fe497adbcd73af1ab756a1b88ffa3/resources/Code/input-event-codes.h#L191).
+
 ## Putting it all together:
 
-| IRMP_code | factory_code | key_code |
-| -- | -- | ---- |
-| 0xb24d`4040` | 0x40400001 | |
-| `0x`b2`4d`4040 |  | 0x4d |
+| IRMP_code | factory_code | key_code |event_code | key_function |
+| :--: | :--: | :--: | :--: | :--: |
+| 0xb24d`4040` | 0x40400001 | | |
+| `0x`b2`4d`4040 |  | 0x4d | 116 | KEY_POWER |
+
+Proceed for each key on the remote.
+
+| IRPM_code | key_code | event_code | key_function |
+| :--: | :--: | :--: | :--: |
+| 0xb2`4d`4040 | 0x4d | 116 | KEY_POWER |
+| 0xbc`43`4040 | 0x43 |  | KEY_MUTE |
+| 0xe8`17`4040 | 0x17 |  | KEY_VOLUMEDOWN |
+| 0xe7`18`4040 | 0x18 |  | KEY_VOLUMEUP |
+| 0xf4`0b`4040 | 0x0b |  | KEY_UP |
+| 0xf1`0e`4040 | 0x0e |  | KEY_DOWN |
+| 0xef`10`4040 | 0x10 |  | KEY_LEFT |
+| 0xee`11`4040 | 0x11 |  | KEY_RIGHT |
+| 0xf2`0d`4040 | 0x0d |  | KEY_ENTER |
+| 0xe5`1a`4040 | 0x1a |  | KEY_HOME |
+| 0xba`45`4040 | 0x45 |  | KEY_MENU |
+| 0xbd`42`4040 | 0x42 |  | KEY_BACK |
+| 0xfe`01`4040 | 0x01 |  | KEY_1 |
+| 0xfd`02`4040 | 0x02 |  | KEY_2 |
+| 0xfc`03`4040 | 0x03 |  | KEY_3 |
+| 0xfb`04`4040 | 0x04 |  | KEY_4 |
+| 0xfa`05`4040 | 0x05 |  | KEY_5 |
+| 0xf9`06`4040 | 0x06 |  | KEY_6 |
+| 0xf8`07`4040 | 0x07 |  | KEY_7 |
+| 0xf7`08`4040 | 0x08 |  | KEY_8 |
+| 0xf6`09`4040 | 0x09 |  | KEY_9 |
+| 0xff`00`4040 | 0x00 |  | KEY_0 |
+| 0xb8`47`4040 | 0x47 |  | KEY_PLAYPAUSE # MOUSE |
+| 0xf3`0c`4040 | 0x0c |  | KEY_BACKSPACE # <x] |
+
+## Entering everything in remote.conf
+
+
+
+
+
+
  
