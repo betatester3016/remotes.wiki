@@ -122,8 +122,8 @@ Proceed for each key on the remote.
 | 0xf7`08`4040 | 0x08 | 9 | KEY_8 |
 | 0xf6`09`4040 | 0x09 | 10 | KEY_9 |
 | 0xff`00`4040 | 0x00 | 11 | KEY_0 |
-| 0xb8`47`4040 | 0x47 | 119 | KEY_PLAYPAUSE # MOUSE |
-| 0xf3`0c`4040 | 0x0c |  | KEY_BACKSPACE # <x] |
+| 0xb8`47`4040 | 0x47 | 119 | KEY_PLAYPAUSE # (mouse) |
+| 0xf3`0c`4040 | 0x0c | 52 | KEY_O # <x] (Player process info) |
 
 ## Entering the data in remote.conf
 
@@ -219,7 +219,7 @@ key_begin
     0x00 11  # KEY_0
 
     0x53 119 # KEY_MEDIA_PAUSE (MOUSE)
-    0x44 52  # KEY_O <X] (SHOW CODEC INFO)
+    0x44 52  # KEY_O <X] (PLAYER PROCESS INFO)
 
 key_end
 
@@ -255,7 +255,7 @@ repeat_key_begin
     0x00 11  # KEY_0
 
     0x53 119 # KEY_MEDIA_PAUSE (MOUSE)
-    0x44 52  # KEY_O <X] (SHOW CODEC INFO)
+    0x44 52  # KEY_O <X] (PLAYER PROCESS INFO)
 
 repeat_key_end
 ```
