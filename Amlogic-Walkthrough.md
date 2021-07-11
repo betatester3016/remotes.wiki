@@ -29,7 +29,9 @@ Settings/Media/[General](https://kodi.wiki/view/Settings/Media/General) and enab
 
 **In** [**Kodi File Manager**](https://kodi.wiki/view/File_manager):
 
- * add storage (screenshots 0-8 on device)
+ * add storage
+
+![image](https://user-images.githubusercontent.com/49594656/125179899-f8d6f080-e1b8-11eb-9ba2-e597a1bf9277.png)
 
 **In CoreELEC**:
 
