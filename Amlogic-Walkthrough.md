@@ -223,8 +223,6 @@ key_begin
 
 key_end
 
-# repeat key codes
-
 repeat_key_begin
 
     0x4d 116 # KEY_POWER
