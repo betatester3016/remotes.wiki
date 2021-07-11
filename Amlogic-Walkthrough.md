@@ -175,7 +175,7 @@ repeat_peroid   = 120
 release_delay   = 20
 debug_enable    = 1
 
-fn_key_scancode    = 0x47     # KEY_PLAYPAUSE <=> MOUSE
+fn_key_scancode    = 0x47     # MOUSE
 left_key_scancode  = 0x10     # KEY_LEFT
 right_key_scancode = 0x11     # KEY_RIGHT
 up_key_scancode    = 0x0b     # KEY_UP
@@ -218,7 +218,7 @@ key_begin
     0x09 10  # KEY_9
     0x00 11  # KEY_0
 
-    0x53 119 # KEY_MEDIA_PAUSE (MOUSE)
+#    KEY_MOUSE IS MAPPED IN fn_scancode
     0x44 52  # KEY_O <X] (PLAYER PROCESS INFO)
 
 key_end
@@ -252,7 +252,7 @@ repeat_key_begin
     0x09 10  # KEY_9
     0x00 11  # KEY_0
 
-    0x53 119 # KEY_MEDIA_PAUSE (MOUSE)
+#    KEY_MOUSE IS MAPPED IN fn_scancode
     0x44 52  # KEY_O <X] (PLAYER PROCESS INFO)
 
 repeat_key_end
