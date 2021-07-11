@@ -39,12 +39,11 @@ Settings/CoreELEC/Services/SSH
 
 * Enable SSH
 
-(TO BE INSERTED: screenshot)
-
+![image](https://user-images.githubusercontent.com/49594656/125179820-c678c380-e1b7-11eb-9e16-7271299ac1bd.png)
 
 | IMPORTANT|
 | ---- |
-| Ensure the PC and TV Box are both hard wired to, and receive their IP, Gateway and DNS from, the home router or modem. |
+| Ensure the MS Windows PC and Android Set-top Box are both hard wired to, and receive their IP, Gateway and DNS from, the home router or modem. |
 
 ## SSH into device
 
