@@ -14,30 +14,11 @@ This step by step tutorial shows how to create a remote.conf for a Tanix Factory
 
 ## Preparations
 
-Boot CoreELEC and:
-
-**In Kodi**:
-
-Change [settings](https://kodi.wiki/view/Settings) level to Advanced
-
-Goto
-
-Settings/Media/[General](https://kodi.wiki/view/Settings/Media/General) and enable: 
-
- * Show hidden files and directories
- * Allow file renaming and deletion
-
-**In** [**Kodi File Manager**](https://kodi.wiki/view/File_manager):
-
- * add storage
-
-![image](https://user-images.githubusercontent.com/49594656/125179899-f8d6f080-e1b8-11eb-9ba2-e597a1bf9277.png)
-
 **In CoreELEC**:
 
-Goto 
+![ceconfig2](https://user-images.githubusercontent.com/49594656/125180096-b19e2f00-e1bb-11eb-9be8-454106230924.png)
 
-Settings/CoreELEC/Services/SSH
+Use the CoreELEC configuration addon to access the SSH settings.
 
 * Enable SSH
 
