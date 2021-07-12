@@ -127,6 +127,10 @@ Proceed for each key on the remote.
 
 ## Entering the data in remote.conf
 
+Write the remote.conf file with a Windows text editor with RAW support such as [vim for Windows](https://www.vim.org/download.php#pc).
+
+![image](https://user-images.githubusercontent.com/49594656/125302785-e2808000-e2f1-11eb-9383-268a4f5ec147.png)
+
 ```
 #
 # *********************************************************************************************************
@@ -200,8 +204,8 @@ key_begin
     0x0b 103 # KEY_UP
     0x0e 108 # KEY_DOWN
     0x10 105 # KEY_LEFT
-    0x11 106 #KEY_RIGHT
-    0x0d 97  #KEY_ENTER
+    0x11 106 # KEY_RIGHT
+    0x0d 97  # KEY_ENTER
 
     0x1a 102 # KEY_HOME
     0x45 125 # KEY_MENU
@@ -219,7 +223,7 @@ key_begin
     0x00 11  # KEY_0
 
 #    KEY_MOUSE IS MAPPED IN fn_scancode
-    0x44 24  # KEY_O <X] (PLAYER PROCESS INFO)
+    0x0c 24  # KEY_O <X] (PLAYER PROCESS INFO)
 
 key_end
 
@@ -234,8 +238,8 @@ repeat_key_begin
     0x0b 103 # KEY_UP
     0x0e 108 # KEY_DOWN
     0x10 105 # KEY_LEFT
-    0x11 106 #KEY_RIGHT
-    0x0d 97  #KEY_ENTER
+    0x11 106 # KEY_RIGHT
+    0x0d 97  # KEY_ENTER
 
     0x1a 102 # KEY_HOME
     0x45 125 # KEY_MENU
@@ -253,11 +257,9 @@ repeat_key_begin
     0x00 11  # KEY_0
 
 #    KEY_MOUSE IS MAPPED IN fn_scancode
-    0x44 24  # KEY_O <X] (PLAYER PROCESS INFO)
+    0x0c 24  # KEY_O <X] (PLAYER PROCESS INFO)
 
 repeat_key_end
 ```
-
-
 
  
