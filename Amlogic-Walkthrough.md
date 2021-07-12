@@ -229,9 +229,6 @@ key_end
 
 repeat_key_begin
 
-    0x4d 116 # KEY_POWER
-    0x43 113 # KEY_MUTE
-
     0x17 114 # KEY_VOLUMEDOWN
     0x18 115 # KEY-VOLUMEUP
 
@@ -239,25 +236,6 @@ repeat_key_begin
     0x0e 108 # KEY_DOWN
     0x10 105 # KEY_LEFT
     0x11 106 # KEY_RIGHT
-    0x0d 97  # KEY_ENTER
-
-    0x1a 102 # KEY_HOME
-    0x45 125 # KEY_MENU
-    0x42 1   # KEY_BACK
-
-    0x01 2   # KEY_1 
-    0x02 3   # KEY_2
-    0x03 4   # KEY_3
-    0x04 5   # KEY_4
-    0x05 6   # KEY_5
-    0x06 7   # KEY_6
-    0x07 8   # KEY_7
-    0x08 9   # KEY_8
-    0x09 10  # KEY_9
-    0x00 11  # KEY_0
-
-#    KEY_MOUSE IS MAPPED IN fn_scancode
-    0x0c 24  # KEY_O <X] (PLAYER PROCESS INFO)
 
 repeat_key_end
 ```
