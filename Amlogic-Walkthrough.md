@@ -1,6 +1,8 @@
 ## Abstract:
 
-This step by step tutorial shows how to create a remote.conf for a Tanix Factory Remote from scatch by using a PC, SSH, and a LAN.
+This step by step tutorial shows how to create a remote.conf for a Tanix Factory Remote using a Windows PC, SSH (Putty), and a Home Area Network ([HAN](https://en.wikipedia.org/wiki/Home_network)).
+
+The instructions can easily be adapted for other Operating Systems.
 
 ![image](https://user-images.githubusercontent.com/49594656/125179356-a0e9bb00-e1b3-11eb-9175-5e676c8b6d84.png)
 
@@ -12,21 +14,25 @@ This step by step tutorial shows how to create a remote.conf for a Tanix Factory
 * [Home Area Network](https://en.wikipedia.org/wiki/Home_network)
 * [CoreELEC](https://coreelec.org/) booting from (μ)SD Card or USB Flash Drive
 
+| IMPORTANT |
+| ---- |
+| Ensure the MS Windows PC and Android Set-top Box are both hard wired to, and receiving their network settings automatically from, the [home router or modem](https://en.wikipedia.org/wiki/Wireless_router). |
+
 ## Preparations
 
 **In CoreELEC**:
 
-![ceconfig2](https://user-images.githubusercontent.com/49594656/125180096-b19e2f00-e1bb-11eb-9be8-454106230924.png)
-
 Use the CoreELEC configuration addon to access the SSH settings.
+
+![ceconfig2](https://user-images.githubusercontent.com/49594656/125180096-b19e2f00-e1bb-11eb-9be8-454106230924.png)
 
 * Enable SSH
 
 ![image](https://user-images.githubusercontent.com/49594656/125179820-c678c380-e1b7-11eb-9e16-7271299ac1bd.png)
 
-| IMPORTANT|
-| ---- |
-| Ensure the MS Windows PC and Android Set-top Box are both hard wired to, and receiving their network settings automatically from, the [home router or modem](https://en.wikipedia.org/wiki/Wireless_router). |
+Find the IP of the device in Settings/System information/Summary:
+
+![image](https://user-images.githubusercontent.com/49594656/125306026-75bab500-e2f4-11eb-8e8f-53e528c930f4.png)
 
 ## SSH into device
 
@@ -127,7 +133,7 @@ Proceed for each key on the remote.
 
 ## Entering the data in remote.conf
 
-Write the remote.conf file with a Windows text editor with RAW support such as [vim for Windows](https://www.vim.org/download.php#pc).
+Write the remote.conf file in a Windows text editor with RAW support such as [vim for Windows](https://www.vim.org/download.php#pc).
 
 ![image](https://user-images.githubusercontent.com/49594656/125302785-e2808000-e2f1-11eb-9383-268a4f5ec147.png)
 
