@@ -83,7 +83,9 @@ The code is structured as follows:
 
 On soc Amlogic only sections 0x, BB and CCCC are needed for remote.conf.
 
-0xBB is the key_code send by keypress.
+AA is the control_bit.
+
+0xBB is the key_code.
 
 CCCC is the factory_code.
 
